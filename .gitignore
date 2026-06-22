@@ -1,0 +1,9 @@
+node_modules
+.turbo
+.next
+out
+dist
+*.log
+.env*.local
+.DS_Store
+.vercel
